@@ -12,3 +12,6 @@ dependencies = [
 dev = [
     "django-debug-toolbar>=6.1.0",
 ]
+prod = [
+    "gunicorn>=23.0.0",
+]
